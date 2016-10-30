@@ -3,6 +3,7 @@
 ## Sensor:
 Se introduce volumen y contenido de una conversación, y trae un indicador 0-100= Baseline del enojo hacia arriba.
 
+* Separador y limpiador de Audio
 * Reconocimiento de Palabras
 * Analizador de Sentimiento del texto, Clasificación Americanizada
 * Analizador de tono de plática (Extracción del ruido de fondo, clasificación de volumen)
